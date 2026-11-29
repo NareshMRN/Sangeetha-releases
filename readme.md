@@ -25,7 +25,7 @@
 - <img src="https://cdn.simpleicons.org/firebase/FFCA28" width="16" height="16" align="center" alt="Push Notifications" /> **Real-Time Push Notifications:** Lock-screen and background push notifications with rich album covers, profile avatars, and direct screen routing on tap.
 - <img src="https://cdn.simpleicons.org/apple/A2AAAD" width="16" height="16" align="center" alt="Apple" /> <img src="https://cdn.simpleicons.org/android/3DDC84" width="16" height="16" align="center" alt="Android" /> **Official iOS (iPhone/iPad) & Android Support:** Native experience on both platforms with background lock-screen audio, zero-latency streaming, and device notification controls.
 - <img src="https://cdn.simpleicons.org/audiomack/FFA000" width="16" height="16" align="center" alt="Playlists" /> **Dynamic Playlist Covers & Play Time:** Playlists automatically use the first song's thumbnail as their cover and dynamically calculate total duration across all tracks.
-- <img src="https://cdn.simpleicons.org/airplay/00C853" width="16" height="16" align="center" alt="Controls" /> **Upgraded Playlist Controls:** Modern ⋮ header menu, instant track Reorder toggle, and an automated "About Playlist" statistics modal.
+- <img src="https://cdn.simpleicons.org/deezer/A238FF" width="16" height="16" align="center" alt="Controls" /> **Upgraded Playlist Controls:** Modern ⋮ header menu, instant track Reorder toggle, and an automated "About Playlist" statistics modal.
 - <img src="https://cdn.simpleicons.org/speedtest/00C853" width="16" height="16" align="center" alt="OTA" /> **Instant Over-The-Air (OTA) Updates:** Seamless patch updates delivered silently in real-time via Shorebird without requiring APK/IPA re-downloads.
 - <img src="https://cdn.simpleicons.org/googleassistant/4285F4" width="16" height="16" align="center" alt="AI" /> **Sangeetha Search Intelligence & AI Curation:** Intelligently matches searched songs across all user-created playlists and pairs them with automated Sangeetha AI collections.
 - <img src="https://cdn.simpleicons.org/databricks/FF3621" width="16" height="16" align="center" alt="Cleaner" /> **Custom Storage & Cache Cleaner:** Granular controls in _Settings_ to inspect and instantly purge cached songs, album art, and temporary data.
@@ -35,7 +35,7 @@
 
 ---
 
-## <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" width="20" height="20" align="center" /> Installation & Downloads
+## <img src="https://cdn.simpleicons.org/icloud/0052FF" width="22" height="22" align="center" alt="Download" /> Installation & Downloads
 
 | Platform                                                                                                 | Format  | Method                                                                                                           |
 | :------------------------------------------------------------------------------------------------------- | :------ | :--------------------------------------------------------------------------------------------------------------- |
@@ -78,12 +78,14 @@
 
 ---
 
-## <img src="https://cdn.simpleicons.org/github/FFFFFF" width="20" height="20" align="center" alt="License" /> License & Releases
+## <img src="https://cdn.simpleicons.org/github/FFFFFF" width="20" height="20" align="center" alt="License" /> License & Disclaimer
+
+This project is strictly for **personal and educational purposes only**. It is **not intended for commercial use or distribution**. All music, tracks, and third-party media belong to their respective copyright owners.
 
 Maintained by [NareshMRN](https://github.com/NareshMRN). All releases are published at [Sangeetha-releases](https://github.com/NareshMRN/Sangeetha-releases).
 
 ---
 
 <p align="center">
-  <sub>© 2026 Sangeetha Music. All rights reserved.</sub>
+  <sub>© 2026 Sangeetha Music. Personal & Educational Use Only. All rights reserved.</sub>
 </p>
